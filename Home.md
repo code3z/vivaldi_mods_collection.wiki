@@ -1,0 +1,1 @@
+Perhaps this could be a good place to write down some modding tips, later.
