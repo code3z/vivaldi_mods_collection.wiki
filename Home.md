@@ -1,1 +1,1 @@
-Perhaps this could be a good place to write down some modding tips, later.
+Hi there! Welcome to the Vivaldi Mods Collection! It has many mods and customizations from the community and is designed for ease of use.
